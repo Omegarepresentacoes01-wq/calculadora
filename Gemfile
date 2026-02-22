@@ -55,4 +55,6 @@ group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"
+  # For compatibility with Rails test runners
+  gem "minitest", "~> 5.14"
 end

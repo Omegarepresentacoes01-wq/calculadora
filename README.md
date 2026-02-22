@@ -1,24 +1,33 @@
-# README
+# Calculadora Finanças
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Aplicação Rails simples com uma calculadora financeira (sistemas PRICE e SAC).
 
-Things you may want to cover:
+Requisitos
 
-* Ruby version
+- Ruby 3.3+ (conforme ambiente)
+- Bundler
 
-* System dependencies
+Instalação
 
-* Configuration
+```bash
+bundle install
+bin/rails db:create db:migrate
+```
 
-* Database creation
+Executando localmente
 
-* Database initialization
+```bash
+bin/rails server
+# Acesse http://localhost:3000 para usar a calculadora
+```
 
-* How to run the test suite
+Testes
 
-* Services (job queues, cache servers, search engines, etc.)
+```bash
+bin/rails test
+```
 
-* Deployment instructions
+Observações
 
-* ...
+- A página inicial já está configurada para a calculadora (`dashboard#index`).
+- Para problemas com gems, rode `bundle update` ou verifique a versão do Ruby.
