@@ -56,5 +56,5 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
   # For compatibility with Rails test runners
-  gem "minitest", "~> 5.14"
+  gem "minitest", "~> 6.0"
 end
